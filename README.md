@@ -2,7 +2,7 @@
 
 Sistema web para gestionar clientes, productos, inventario y cotizaciones de una empresa de venta de servidores y componentes. Proyecto académico de IDAT desarrollado para Wiros Servidores E.I.R.L.
 
-**Autores:** Isaac Huanci Chujai · Hildebrando Gabriel Carrera Palacios
+**Autores:** Isaac Huanci Chujai
 
 ## Funcionalidades
 
