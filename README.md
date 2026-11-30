@@ -1,7 +1,6 @@
 # Sistema Web de Gestión de Cotizaciones — Wiros Servidores E.I.R.L.
 
-Sistema web para gestionar clientes, productos, inventario y cotizaciones de una empresa de venta de servidores y componentes. Proyecto académico de IDAT desarrollado para Wiros Servidores E.I.R.L.
-
+Sistema web para gestionar clientes, productos, inventario y cotizaciones de una empresa de venta de servidores y componentes. Proyecto académico de IDAT, desarrollado como caso de estudio de Wiros Servidores E.I.R.L.
 **Autor:** Isaac Huanci Chujai
 
 ## Funcionalidades
